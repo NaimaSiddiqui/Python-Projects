@@ -1,0 +1,28 @@
+table,th,td{
+    border: 3px solid black
+}
+
+th{
+    background-color: aquamarine;
+    border-radius: 10px;
+}
+
+h1{
+    color: brown;
+}
+
+body{
+    background-color: rgb(127, 255, 163);
+    background-image: url("background.jpeg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+div{
+ background-color: blueviolet;
+ border: 3px solid black;
+ border-color: blue;
+ border-radius: 30px;
+ text-align: center;
+ padding-top: 10px;
+}

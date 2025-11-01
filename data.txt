@@ -1,0 +1,3 @@
+ID: 123, NAME: naima, MARKS: 23
+ID=1234 , NAME=Rithik , MARKS =99 
+ID=234 , NAME=Bob , MARKS =22 
